@@ -60,6 +60,29 @@ npm run start
 
 ---
 
+
+## Hostinger deployment compatibility
+
+This project is aligned with Hostinger-supported frameworks:
+
+- **Frontend:** Next.js (supported)
+- **Backend:** Express (supported)
+
+### Deploy pattern on Hostinger
+
+1. Deploy `apps/frontend` as the Next.js app service.
+2. Deploy `apps/backend` as a separate Node.js (Express) app service.
+3. Set frontend env var `NEXT_PUBLIC_API_BASE_URL` to your backend public URL.
+4. Configure your custom domain and SSL in Hostinger for both services.
+5. Optionally place Cloudflare in front for WAF/rate-limiting and route `/api` + `/ws` through your gateway.
+
+Recommended production start commands:
+
+- Frontend: `npm run build -w apps/frontend && npm run start -w apps/frontend`
+- Backend: `npm run start -w apps/backend`
+
+---
+
 ## Docker operation
 
 ```bash

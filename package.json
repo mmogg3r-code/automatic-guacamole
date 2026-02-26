@@ -10,7 +10,8 @@
     "dev": "concurrently \"npm run dev -w apps/backend\" \"npm run dev -w apps/frontend\"",
     "build": "npm run build -w apps/backend && npm run build -w apps/frontend",
     "start": "concurrently \"npm run start -w apps/backend\" \"npm run start -w apps/frontend\"",
-    "lint": "npm run lint -w apps/frontend"
+    "lint": "npm run lint -w apps/frontend",
+    "test": "npm run test -w apps/backend"
   },
   "devDependencies": {
     "concurrently": "^9.0.1"
