@@ -14,7 +14,7 @@ type BlueprintResponse = {
     offChainAccountingOnly: boolean;
     onChainGameLogic: boolean;
   };
-  sections: Array<{ id: string; title: string; content: string }>;
+  sections: Array<{ id: string; title: string; content: string; implementation?: string[] }>;
 };
 
 const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:4000';
@@ -67,7 +67,7 @@ export default function HomePage() {
           <p className="text-xs uppercase tracking-[0.3em] text-neon">Production-Ready Blueprint</p>
           <h1 className="mt-3 text-3xl font-bold md:text-5xl">Centralized Ethereum Casino Platform</h1>
           <p className="mt-4 max-w-3xl text-slate-300">
-            Node.js implementation scaffold with Fastify backend, Next.js premium UI shell, and real-time event surface.
+            Node.js implementation scaffold with Express backend, Next.js premium UI shell, and real-time event surface.
             Ethereum is treated strictly as a payment rail while all game logic and accounting remain off-chain.
           </p>
           <p className="mt-3 text-xs text-slate-400">Blueprint generated: {generatedAt || 'loading...'}</p>
@@ -85,7 +85,13 @@ export default function HomePage() {
         <section className="grid gap-4 lg:grid-cols-[2fr_1fr]">
           <div className="space-y-4">
             {sections.map((section, index) => (
-              <BlueprintSectionCard key={section.id} index={index} title={section.title} content={section.content} />
+              <BlueprintSectionCard
+                key={section.id}
+                index={index}
+                title={section.title}
+                content={section.content}
+                implementation={section.implementation || []}
+              />
             ))}
           </div>
 

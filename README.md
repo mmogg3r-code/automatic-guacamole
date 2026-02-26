@@ -12,7 +12,7 @@ This repository contains a runnable **Node.js web application** that presents an
 ## Stack included
 
 - **Frontend:** Next.js App Router, TailwindCSS, Framer Motion, Zustand, WebSocket client, React Three Fiber.
-- **Backend:** Node.js + Fastify, WebSocket event engine, Zod validation.
+- **Backend:** Node.js + Express, WebSocket event engine, Zod validation.
 - **Blockchain integration shape:** Ethers.js-compatible service boundaries (designed in blueprint endpoints).
 - **Infra:** Docker Compose and Nginx gateway skeleton.
 

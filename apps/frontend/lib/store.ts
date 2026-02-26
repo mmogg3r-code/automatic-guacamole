@@ -16,6 +16,7 @@ type BlueprintSection = {
   id: string;
   title: string;
   content: string;
+  implementation?: string[];
 };
 
 type AppState = {
