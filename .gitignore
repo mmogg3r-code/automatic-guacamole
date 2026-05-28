@@ -2,34 +2,31 @@
 # Dependencies
 node_modules/
 
-# Build artifacts
-dist/
-build/
-*.min.js
-*.min.css
-
-# Vite specific
-.vite/
-
-# Logs
-*.log
-server.log
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+dist/
+build/
+*.js.map
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Package manager
-package-lock.json
 ```
